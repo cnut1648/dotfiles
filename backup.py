@@ -4,6 +4,7 @@ from pathlib import Path
 import shutil
 
 home = Path("~").expanduser()
+root = Path("/")
 pwd = Path(__file__).parent
 # remove backup folder if exists
 if os.path.exists(pwd / "backup"):
@@ -61,7 +62,8 @@ software = [
     # conda
     home / ".condarc",
     # wallpaper
-    home / "Pictures"
+    home / "Pictures",
+    root / "etc/makepkg.conf",
 ]
 
 directory = [scripts, X, SHELLS, software]

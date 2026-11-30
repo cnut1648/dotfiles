@@ -89,22 +89,18 @@ y=(
     raw-thumbnailer # for viewing raw images in dolphin
 
     ########## applications
-    typora calibre foliate sioyek-git logseq-desktop-git # ebook & notes
+    typora calibre foliate sioyek-git logseq-desktop # ebook & notes
     google-chrome
     # only use free version, has most of features
     masterpdfeditor-free
     inkscape drawio-desktop-bin # drawing
-    tor-browser
     autokey-qt # OneQuick in Linux
     geeqie # image viewer
-    syncthing syncthingtray-qt6 # sync between devices
+    syncthing # sync between devices
     beancount fava # accounting
     clementine # music
 
     ########## programming
-    clion webstorm intellij-idea-ultimate-edition datagrip pycharm-professional # Jetbrains IDE
-    visual-studio-code-bin # vs code
-    lazygit # better git visualized
     postman-bin
     # node version manager
     # only activate after source /usr/share/nvm/init-nvm.sh
@@ -128,9 +124,13 @@ optional=(
     zathura-pdf-mupdf zathura-djvu # fast pdf reader, use sioyek instead
     emacs
     matlab mathematica # see logseq
+    tor-browser
     redshift # plasma has own night color
 
     ########## programming
+    lazygit # better git visualized
+    visual-studio-code-bin # vs code
+    clion webstorm intellij-idea-ultimate-edition datagrip pycharm-professional # Jetbrains IDE
     jmeter # java request monitor
     gurobi # optimization
     # can't use aur matlab since it needs a license file
@@ -158,7 +158,7 @@ optional=(
     # amm, ipython for scala
     scala sbt ammonite
     # for latex note font
-    noto-fonts ttf-fira-code adobe-source-han-sans
+    noto-fonts ttf-fira-code adobe-source-han-sans-cn-fonts
 )
 
 # sudo pacman -Syu;
